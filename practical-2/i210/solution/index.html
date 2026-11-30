@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Creature Card Binder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Creature Card Binder</h1>
+</header>
+
+<main>
+    <section id="controls">
+        <label for="typeFilter">Show type:</label>
+        <select id="typeFilter">
+            <option value="all">All</option>
+            <option value="fire">Fire</option>
+            <option value="water">Water</option>
+            <option value="grass">Grass</option>
+            <option value="electric">Electric</option>
+        </select>
+        <button id="openPack">Open a Pack</button>
+        <button id="clearBinder">Clear Binder</button>
+    </section>
+
+    <p id="packMessage"></p>
+
+    <h2>All Cards</h2>
+    <p id="summary"></p>
+    <section id="cards"></section>
+
+    <h2>My Binder</h2>
+    <section id="binder"></section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
